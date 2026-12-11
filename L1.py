@@ -9,5 +9,7 @@ elif operator=="mul":
    print( int(num1*num2))
 elif num2==0:
    print( "Cannot divisible by 0")
-else:
+elif operator=="div":
    print(num1/num2)
+else:
+   print(f"{operator} not valid ")
