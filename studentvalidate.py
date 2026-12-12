@@ -5,6 +5,6 @@ if len(user_name)>12 :
 elif not user_name.find(" ")==-1:
     print("User name connot contain spaces")
 elif user_name.isalpha()==False:
-    print("only alphabets letters")
+    print("only alphabets")
 else:
     print(f"welcome {user_name}")
