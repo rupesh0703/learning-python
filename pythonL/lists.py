@@ -7,3 +7,6 @@ for num in nums:
 print(dup) 
 
 
+#Reverse a list without using reverse() or slicing.
+for num in range(len(nums)-1,-1,-1) :
+    print(nums[num]) 
