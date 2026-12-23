@@ -1,6 +1,6 @@
 def cal_grade(marks):
     
-   if marks<=0:
+   if marks<0:
       return("No number less than or 0")
    elif marks>100:
          return("No more than 100")
