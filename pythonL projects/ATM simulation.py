@@ -35,5 +35,7 @@ while True:
     elif user=="w":
         am=int(input("Enter the amount to withdraw : "))
         withdraw(am)
+    else:
+        print("Invalid Input")
 
 
