@@ -1,0 +1,4 @@
+My name is Rupesh
+my age is 22
+my goal is to become a AI  engineer
+I Have Done ATM  Simulation Mini Prjectnow im exp the file handling
