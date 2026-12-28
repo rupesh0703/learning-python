@@ -12,7 +12,7 @@
 # file.write("\nI Have Done ATM  Simulation Mini Prject")
 # file.close()
 with open("my_details.txt","a") as file:
-    file.write("now im exp the file handling")
+    file.write("\nnow im exp the file handling")
 with open("my_details.txt","r") as file1:
     cont=file1.read()
     print(cont)
