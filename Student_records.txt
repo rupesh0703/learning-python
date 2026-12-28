@@ -1,0 +1,12 @@
+Name: rupesh
+Age: 22
+Course: python
+
+Name: rajesh
+Age: 21
+Course: c++
+
+Name: arun
+Age: 2
+Course: java
+
