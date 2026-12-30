@@ -18,3 +18,7 @@ Name: MR
 Age: 23
 Course: efe
 
+Name: Thirushan
+Age: 22
+Course: js
+
