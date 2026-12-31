@@ -3,7 +3,8 @@ students = []
 def display():
     print("1.Add Student  (A)")
     print("2.View Student (V)")
-    print("3.Exit         (X)")
+    print("3.Update       (U)")
+    print("4.Exit         (X)")
 
 while True:
     display()
@@ -25,6 +26,22 @@ while True:
         old_students.extend(students)
         with open("pract.json","w") as file:
             json.dump(old_students,file,indent=4)
+    elif choice1=="u":
+        try :
+            with open("pract.json","r") as file:
+                upstudent=json.load(file)
+                ask=input("Enter The Student Name To Update : ")
+                if not upstudent:
+                    print("Student Not Found")
+                else:
+                    for student in upstudent:
+                        if ask==student[name]:
+                            choiceup=input("What To Update Name(N),Age(A),Course(C) : ")       
+
+        except FileNotFoundError:
+            print("Student File Not Found")
+        except json.JSONDecodeError:
+            print("Json File Not Found")
     
     elif choice1=="v":
         try:
